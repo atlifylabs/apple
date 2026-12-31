@@ -1,6 +1,6 @@
 # Atlify Apple
 
-> Shared SwiftUI design system (`AtlifyKit`) and BoltFFI XCFramework build tooling for iOS and macOS Atlify Labs clients.
+> Shared SwiftUI design system (`AtlifyKit`) and BoltFFI XCFramework build tooling for iOS and macOS Atlify clients.
 
 [atlify.com](https://atlify.com/#platform) · [Mobile Spec](https://github.com/atlifylabs/standards/blob/main/design/MOBILE.md) · `Apache-2.0`
 

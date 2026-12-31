@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Reusable BoltFFI -> iOS XCFramework build template for Atlify Labs iOS apps.
+# Reusable BoltFFI -> iOS XCFramework build template for Atlify iOS apps.
 # Usage: ./scripts/build-xcframework.sh <ffi-crate-dir>
 set -euo pipefail
 
