@@ -1,6 +1,9 @@
 # Atlify Apple (`atlifylabs/apple`)
 
-Shared SwiftUI design system (`AtlifyKit`) and BoltFFI XCFramework tooling for iOS and Apple-platform Atlify Labs clients (`tavle`, future `lytt` / `gnist` / Wave 3 apps).
+Shared SwiftUI design system (`AtlifyKit`) and BoltFFI XCFramework tooling for iOS and Apple-platform Atlify Labs clients (`tavle`, future `lytt`, `gnist`, and Wave 3 apps).
+
+- **Website:** [atlify.com/#platform](https://atlify.com/#platform)
+- **License:** Apache-2.0
 
 ## What's Included
 
@@ -22,4 +25,4 @@ packages:
 
 ## License
 
-Apache-2.0 — see [LICENSE](./LICENSE).
+Apache-2.0. See [LICENSE](./LICENSE).
