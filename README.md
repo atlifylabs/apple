@@ -1,4 +1,4 @@
-# Atlify Apple
+# <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/atlifylabs/standards/main/assets/logos/atlify-dark.svg"><img src="https://raw.githubusercontent.com/atlifylabs/standards/main/assets/logos/atlify-light.svg" width="40" height="40" align="center" alt=""></picture> Atlify Apple
 
 > Shared SwiftUI design system (`AtlifyKit`) and BoltFFI XCFramework build tooling for iOS and macOS Atlify clients.
 
