@@ -11,9 +11,9 @@
 | Module / Script | Responsibility |
 |---|---|
 | `AtlifyPalette` | Monochrome Light and Dark color tokens matching `atlify-gpui`, `com.atlify:ui`, and `@atlify/ui` |
-| `AtlifyLog` | PII-safe redaction stripping `atlify_*` relay tokens and `atlify1_*` tickets before `os_log` |
-| `AtlifyTicketParser` | Prefix and structure validation for RFC-0002 `atlify1_...` QR pairing and workspace tickets |
-| `scripts/build-xcframework.sh` | Reusable BoltFFI 0.32 to `.xcframework` build template with `--remap-path-prefix` |
+| `AtlifyLog` | Redacts Atlify relay tokens and `atlify1_`, `skriv-pair:` and `ab1_` tickets in diagnostic text |
+| `AtlifyTicketFormat.isValidShape` | Checks the prefix and alphabet. Signature and expiry checks belong in the Rust ticket verifier |
+| `scripts/build-xcframework.sh` | Reusable BoltFFI to `.xcframework` build template with `--remap-path-prefix` |
 
 ## Quickstart
 

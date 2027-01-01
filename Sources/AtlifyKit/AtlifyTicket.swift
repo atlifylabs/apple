@@ -17,17 +17,12 @@ public enum AtlifyTicketFormat {
 }
 
 public enum AtlifyLog {
-    /// Strips Atlify relay tokens (`atlify_*`) and pairing tickets (`atlify1_*`) from log messages.
+    /// Redact credentials and tickets even in URLs, JSON and multiline diagnostics.
     public static func redact(_ input: String) -> String {
-        input
-            .split(separator: " ", omittingEmptySubsequences: false)
-            .map { token -> String in
-                let s = String(token)
-                if s.hasPrefix("atlify_") || s.hasPrefix("atlify1_") {
-                    return "[REDACTED]"
-                }
-                return s
-            }
-            .joined(separator: " ")
+        input.replacingOccurrences(
+            of: #"(?:atlify1?_|ab1_|skriv-pair:)[A-Za-z0-9_-]+"#,
+            with: "[REDACTED]",
+            options: .regularExpression
+        )
     }
 }
